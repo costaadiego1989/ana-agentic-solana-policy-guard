@@ -1,0 +1,10 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/shared" },
+    { "path": "./packages/treasury-guard" },
+    { "path": "./packages/task-wallet-fabric" },
+    { "path": "./packages/cloaked-vendor-mesh" },
+    { "path": "./apps/api" }
+  ]
+}

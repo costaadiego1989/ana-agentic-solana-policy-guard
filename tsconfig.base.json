@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "baseUrl": ".",
+    "paths": {
+      "@colosseum/shared": ["packages/shared/src/index.ts"],
+      "@colosseum/treasury-guard": ["packages/treasury-guard/src/index.ts"],
+      "@colosseum/task-wallet-fabric": ["packages/task-wallet-fabric/src/index.ts"],
+      "@colosseum/cloaked-vendor-mesh": ["packages/cloaked-vendor-mesh/src/index.ts"]
+    },
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "composite": true
+  }
+}

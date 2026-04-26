@@ -1,0 +1,47 @@
+---
+description: Enforce SpecPulse-style specification-driven development in this repo.
+alwaysApply: true
+---
+
+# Spec-driven workflow
+
+This project follows a strict `spec -> plan -> task -> execute -> validate` workflow.
+
+When working on a feature:
+
+1. Read `FRONTIER_SCOPE.md`, `docs/ARCHITECTURE.md`, and `docs/BACKLOG.md`.
+2. Identify the module being changed.
+3. Update or create the relevant files in `.specpulse/specs/`, `.specpulse/plans/`, and `.specpulse/tasks/`.
+4. Only then implement code changes.
+
+## Required behavior
+
+- Do not jump straight into coding for a new feature without updating the spec.
+- Keep implementation consistent with the current module boundaries.
+- When scope changes, update the affected spec, plan, and task summary in the same workstream.
+- Prefer small, reviewable slices tied to one module or one demo moment.
+- Call out assumptions explicitly if the repo does not yet contain implementation details.
+
+## Repository sources of truth
+
+- Product thesis: `FRONTIER_SCOPE.md`
+- System design: `docs/ARCHITECTURE.md`
+- Build order and priorities: `docs/BACKLOG.md`
+- Current working context: `.specpulse/memory/context.md`
+- Architecture decisions: `.specpulse/memory/decisions.md`
+
+## Demo-first constraint
+
+This is a hackathon repo. Favor:
+
+- visible user value;
+- clear failure/success states;
+- admin control surfaces;
+- logs and auditability;
+- simple but believable architecture.
+
+Avoid:
+
+- premature protocol abstraction;
+- speculative scalability work;
+- hidden complexity with no demo payoff.
