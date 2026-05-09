@@ -7,3 +7,14 @@ coverage/
 .env
 prisma/dev.db
 prisma/dev.db-journal
+.docs/
+.idea/
+.vscode/
+*.log
+*.tsbuildinfo
+*.env
+*.env.local
+.specpulse/
+.cursor/
+.agents/
+
