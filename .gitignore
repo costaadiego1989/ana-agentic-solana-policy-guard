@@ -17,4 +17,6 @@ prisma/dev.db-journal
 .specpulse/
 .cursor/
 .agents/
+agents/
+docs/
 
